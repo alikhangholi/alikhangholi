@@ -24,13 +24,13 @@ I specialize in building scalable, high-performance web applications using **Ang
 
 ---
 
+### 📉 GitHub Activity
+
+> ℹ️ **Note:** Most of my recent professional contributions are on **private enterprise GitLab repositories** due to NDA agreements. I am currently working on open-sourcing my architectural patterns here.
+
+---
+
 ### 📫 Connect with me
 
 *   💼 [LinkedIn](https://www.linkedin.com/in/alikhangholi)
 *   📧 [Email](mailto:alikhangholi@gmail.com)
-
-<!--
-Here are some ideas to get you started:
-- 🔭 I’m currently working on open-sourcing my Angular utilitarian library.
-- 👯 I’m looking to collaborate on Nx plugin development.
--->
